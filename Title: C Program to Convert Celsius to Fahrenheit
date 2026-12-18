@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main()
+{
+    float c, f;
+
+    c = 25;
+
+    f = (c * 9 / 5) + 32;
+
+    printf("Fahrenheit = %.2f", f);
+
+    return 0;
+}
+output:
+Fahrenheit = 77.00
