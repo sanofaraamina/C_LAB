@@ -1,0 +1,38 @@
+#include <iostream>
+using namespace std;
+
+class Calculator
+{
+public:
+    int add(int a, int b)
+    {
+        return a + b;
+    }
+
+    int add(int a, int b, int c)
+    {
+        return a + b + c;
+    }
+
+    float add(float a, float b)
+    {
+        return a + b;
+    }
+};
+
+int main()
+{
+    Calculator obj;
+
+    cout << "Addition of two numbers = " << obj.add(10, 20) << endl;
+
+    cout << "Addition of three numbers = " << obj.add(10, 20, 30) << endl;
+
+    cout << "Addition of float numbers = " << obj.add(2.5f, 3.5f) << endl;
+
+    return 0;
+}
+output :
+Addition of two numbers = 30
+Addition of three numbers = 60
+Addition of float numbers = 6
